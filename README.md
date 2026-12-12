@@ -2,15 +2,16 @@
 
 Run your Restream live streams from your AI assistant, then turn finished streams into reports, transcripts, captions, show notes, posts, clips and cards. This plugin is published by Restream, Inc. It connects to Restream's official MCP server without bundled skills. You need a Restream account; the plugin works on every Restream plan, and paid features stay subject to your plan.
 
-This package targets Claude (claude.ai, Cowork, Claude Code), Codex, Cursor and Grok Bot, VS Code with GitHub Copilot, and other apps that read Agent Skills. Directory users receive updates after the updated listing is reviewed. ChatGPT skills are deferred to a separate submission after the current approval.
+See [Connect a client](https://restream.io/mcp/docs-connect) for the available Restream integrations and instructions for each client.
 
 ## Install
 
 - **Claude (claude.ai, Cowork):** Customize → Plugins → find **Restream**, then open its Connectors tab and sign in to Restream. Team and Enterprise owners can make it available or required for the whole organization.
 - **Claude Code:** `/plugin marketplace add restreamio/cursor-mcp-plugin`, then `/plugin install restream@restream`. To get updates automatically, turn on auto-update in `/plugin` → Marketplaces.
 - **Codex CLI:** `codex plugin marketplace add restreamio/cursor-mcp-plugin`, then install **Restream** from `/plugins`.
-- **ChatGPT:** coming soon to the ChatGPT plugin directory.
-- **Cursor and Grok Bot:** install **Restream** from the Cursor Marketplace.
+- **ChatGPT:** open [Restream in the ChatGPT plugin directory](https://chatgpt.com/plugins?search=restream), add it, then sign in to Restream when prompted.
+- **Cursor:** install **Restream** from the Cursor Marketplace.
+- **Grok Bot:** open [Restream for Grok Bot](https://x.ai/bot/plugin/59963775), click **Add**, then sign in to Restream when prompted.
 - **Grok Build (xAI CLI):** Grok reads Claude Code plugins, so add this repo as a plugin marketplace with `grok plugin marketplace add`, then install **Restream** from `/plugins`.
 - **VS Code / GitHub Copilot CLI:** `copilot plugin marketplace add restreamio/cursor-mcp-plugin`, then `copilot plugin install restream@restream`.
 
